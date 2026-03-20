@@ -1,0 +1,14 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "ecommerce",
+      "driver": "PostgreSQL",
+      "server": "127.0.0.1",
+      "port": 5432,
+      "database": "ecommerce_analytics",
+      "username": "postgres",
+      "password": "postgres123",
+      "passwordDriver": "SQLTools Driver Credentials"
+    }
+  ]
+}

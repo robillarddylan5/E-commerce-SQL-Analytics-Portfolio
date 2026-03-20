@@ -1,0 +1,53 @@
+# =============================================================
+# Requirements — E-Commerce SQL Analytics Portfolio
+# =============================================================
+# This is a pure SQL project. No Python runtime is required
+# to run the core queries. The packages below are optional
+# and only needed if you want to extend the project with
+# Python-based data generation, visualisation, or automation.
+# =============================================================
+
+
+# -------------------------------------------------------------
+# DATABASE
+# -------------------------------------------------------------
+# PostgreSQL 15+  https://www.postgresql.org/download/
+# psql CLI        (bundled with PostgreSQL)
+
+
+# -------------------------------------------------------------
+# OPTIONAL: Python extensions (if extending the project)
+# Install with: pip install -r requirements.txt
+# -------------------------------------------------------------
+
+# Database connectivity
+psycopg2-binary==2.9.9        # PostgreSQL adapter for Python
+sqlalchemy==2.0.25            # ORM + connection pooling
+
+# Data manipulation
+pandas==2.2.0                 # DataFrames and data wrangling
+numpy==1.26.3                 # Numerical operations
+
+# Fake data generation (to scale dataset to 10,000+ rows)
+faker==22.2.0                 # Realistic fake names, emails, addresses
+
+# Data visualisation
+matplotlib==3.8.2             # Charts and plots
+seaborn==0.13.2               # Statistical visualisations
+plotly==5.18.0                # Interactive charts
+
+# Jupyter (for exploratory analysis notebooks)
+jupyter==1.0.0
+ipykernel==6.29.0
+
+# Environment management
+python-dotenv==1.0.0          # Load .env files (for DB credentials)
+
+
+# -------------------------------------------------------------
+# RECOMMENDED SQL CLIENTS (no install via pip — download directly)
+# -------------------------------------------------------------
+# VS Code + SQLTools extension  https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools
+# pgAdmin 4                     https://www.pgadmin.org/download/
+# DBeaver                       https://dbeaver.io/download/
+# TablePlus                     https://tableplus.com/
