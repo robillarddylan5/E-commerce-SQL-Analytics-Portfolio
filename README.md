@@ -181,7 +181,7 @@ Indexes            │ Performance optimisation for analytical workloads
 
 ## 👤 Author
 
-**Your Name**
+**Dylan Robillard**
 [LinkedIn](https://www.linkedin.com/in/dylan-robillard-a37406304/) · [GitHub](https://github.com/robillarddylan5)
 
 
